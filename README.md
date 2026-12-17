@@ -173,7 +173,7 @@ A free, lightweight Adobe After Effects CEP extension for creating, previewing, 
 
 - **Discord**: [Join the community](https://www.discord.gg/kMdnrGGf3p)
 - **YouTube**: [Vergil1000](https://www.youtube.com/@Vergil1000)
-- **Email**: [koushikmallick2002@gmail.com](mailto:koushikmallick2002@gmail.com)
+- **Email**: [koushikmallick2002@gmail.com](mailto:iamvergil1000@gmail.com)
 - **Feedback Form**: [Submit bugs or suggestions](https://docs.google.com/forms/d/e/1FAIpQLSfymHk5ygvyQy5AHubEUOJSiPmvneQtD9l3aKD0JqJ7VcTisg/viewform?usp=sharing)
 
 ---
