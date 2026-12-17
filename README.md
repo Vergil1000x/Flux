@@ -189,7 +189,7 @@ A free, lightweight Adobe After Effects CEP extension for creating, previewing, 
 - **[grishka/AE CubicBezier.jsx](https://gist.github.com/grishka/83755b852a1968b8a98e2153eb5c060f)** — reference for converting cubic Bézier curves to speed and influence.
 - **[zepha (CodePen)](https://codepen.io/zepha/pen/gapMVW)** — inspiration for cubic Bézier graph rendering.
 - **[Vergil1000](https://www.youtube.com/@Vergil1000)** — creator, maintainer, packaging, and documentation.
-- Built with assistance from **ChatGPT** and **Grok**.
+- Built with assistance from **ChatGPT**, **Grok** and **Gemini**.
 
 ## License
 
