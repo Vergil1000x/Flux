@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0"
+    ExtensionBundleId="com.vergil1000.flux"
+    ExtensionBundleVersion="1.0.0"
+    ExtensionBundleName="Flux">
+    <ExtensionList>
+        <Extension Id="com.vergil1000.flux" Version="2.0.0"/>
+    </ExtensionList>
+    <ExecutionEnvironment>
+        <HostList>
+            <Host Name="AEFT" Version="[14.0,99.0]"/>
+        </HostList>
+        <LocaleList>
+            <Locale Code="All"/>
+        </LocaleList>
+        <RequiredRuntimeList>
+            <RequiredRuntime Name="CSXS" Version="7.0"/>
+        </RequiredRuntimeList>
+    </ExecutionEnvironment>
+    <DispatchInfoList>
+        <Extension Id="com.vergil1000.flux">
+            <DispatchInfo>
+                <Resources>
+                    <MainPath>./html/index.html</MainPath>
+                    <ScriptPath>./jsx/aeScript.jsxbin</ScriptPath>
+                    <Icons>
+                        <Icon Type="Normal">./images/IconLight.png</Icon>
+                        <Icon Type="RollOver">./images/IconLight.png</Icon>
+                        <Icon Type="DarkNormal">./images/IconDark.png</Icon>
+                        <Icon Type="DarkRollOver">./images/IconDark.png</Icon>
+                        <Icon Type="Normal" Size="High">./images/IconLight@2x.png</Icon>
+                        <Icon Type="RollOver" Size="High">./images/IconLight@2x.png</Icon>
+                        <Icon Type="DarkNormal" Size="High">./images/IconDark@2x.png</Icon>
+                        <Icon Type="DarkRollOver" Size="High">./images/IconDark@2x.png</Icon>
+                    </Icons>
+                </Resources>
+                <UI>
+                    <Type>Panel</Type>
+                    <Menu>Flux</Menu>
+                    <Geometry>
+                        <Size>
+                            <Height>600</Height>
+                            <Width>400</Width>
+                        </Size>
+                    </Geometry>
+                </UI>
+            </DispatchInfo>
+        </Extension>
+    </DispatchInfoList>
+</ExtensionManifest>
